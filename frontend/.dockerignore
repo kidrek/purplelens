@@ -1,0 +1,9 @@
+# Le Dockerfile fait un `COPY . .` : sans cette liste, le contexte embarque des
+# artefacts locaux (node_modules de l'hôte — binaires arm64 sur Apple Silicon alors
+# que l'image est amd64 — et un dist/ potentiellement périmé) qui n'ont rien à faire
+# dans le build. Les dépendances sont installées dans l'étage `deps` à partir du seul
+# package.json ; le bundle est produit par `npm run build` dans l'image.
+node_modules
+dist
+.git
+*.log
