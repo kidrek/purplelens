@@ -8,10 +8,10 @@ personnes, scénarios de menace, audits, exercices Purple, chaînes d'attaque,
 observations défensives, vulnérabilités, tickets de détection, livrables — et un
 **sous-système de preuves chiffrées** de bout en bout.
 
-Ce dépôt implémente les documents normatifs du projet (à la racine du dépôt) : cahier
-des charges v2 (`cahier_des_charges_v2.md`), architecture technique DAT v1.0
-(`dat_v1.1.md`), spécification Auth & RBAC v2.1
-(`Backend_specification_auth_rbac_v2.md`) et direction artistique v2.7.
+Ce dépôt implémente les documents normatifs du projet (dans `docs/`) : cahier
+des charges v2 (`docs/cahier_des_charges_v2.md`), architecture technique DAT v1.0
+(`docs/dat_v1.1.md`), spécification Auth & RBAC v2.1
+(`docs/Backend_specification_auth_rbac_v2.md`) et direction artistique v2.7.
 
 ## Visite guidée
 

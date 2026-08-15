@@ -8,10 +8,10 @@ threat scenarios, audits, Purple exercises, attack chains, defensive observation
 vulnerabilities, detection tickets, deliverables — and an **end-to-end encrypted
 evidence subsystem**.
 
-This repository implements the project's normative documents (at the repo root):
-requirements specification v2 (`cahier_des_charges_v2.md`), technical architecture DAT
-v1.0 (`dat_v1.1.md`), Auth & RBAC specification v2.1
-(`Backend_specification_auth_rbac_v2.md`) and artistic direction v2.7.
+This repository implements the project's normative documents (in `docs/`):
+requirements specification v2 (`docs/cahier_des_charges_v2.md`), technical architecture DAT
+v1.0 (`docs/dat_v1.1.md`), Auth & RBAC specification v2.1
+(`docs/Backend_specification_auth_rbac_v2.md`) and artistic direction v2.7.
 
 ## Guided tour
 

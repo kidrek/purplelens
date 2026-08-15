@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A multi-tenant cyber operations platform (offensive/defensive "Purple Team" coordination). Manages the full lifecycle: organizations, applications, resources, threat scenarios, audits, Purple exercises, attack chains, defensive observations, vulnerabilities, detection tickets, deliverables — and a **subsystem for end-to-end encrypted evidence**.
 
-Implements normative documents (at repo root): cahier des charges v2 (`cahier_des_charges_v2.md`), architecture technique DAT v1.0 (`dat_v1.1.md`), Auth & RBAC spec v2.1 (`Backend_specification_auth_rbac_v2.md`), artistic direction v2.7.
+Implements normative documents (in `docs/`): cahier des charges v2 (`docs/cahier_des_charges_v2.md`), architecture technique DAT v1.0 (`docs/dat_v1.1.md`), Auth & RBAC spec v2.1 (`docs/Backend_specification_auth_rbac_v2.md`), artistic direction v2.7.
 
 ## Quick Commands (all via Makefile, from repo root)
 
